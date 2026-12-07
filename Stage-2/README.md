@@ -1,0 +1,1 @@
+This directory contains the source code for Stage-2 of ConFus-Net. It implements the Combiner-based compositional learning module, which integrates visual and textual representations through adaptive modality weighting and residual fusion.
